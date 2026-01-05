@@ -1,0 +1,14 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const FilaPrioridade_1 = require("./FilaPrioridade");
+const fila = new FilaPrioridade_1.FilaPrioridade(5);
+fila.inserir("Tarefa comum", FilaPrioridade_1.Prioridade.NORMAL);
+fila.inserir("Erro crítico", FilaPrioridade_1.Prioridade.MUITO_ALTA);
+fila.inserir("Atualização simples", FilaPrioridade_1.Prioridade.BAIXA);
+fila.inserir("Mensagem importante", FilaPrioridade_1.Prioridade.ALTA);
+console.log("Próximo:", fila.proximo());
+console.log("Removido:", fila.remover());
+console.log("Removido:", fila.remover());
+console.log("Tamanho:", fila.tamanho());
+fila.limpar();
+console.log("Fila vazia?", fila.estaVazia());
